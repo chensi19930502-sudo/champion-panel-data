@@ -256,6 +256,17 @@
    "shares": 10,
    "sleeve": "moomoo",
    "ticker": "VLO"
+  },
+  {
+   "cost": 0,
+   "dayMove": -0.28,
+   "exit": 150.06,
+   "exit_date": "2026-11-30",
+   "pnl": 96.57,
+   "reason": "手动卖出",
+   "shares": 0.6435,
+   "sleeve": "moomoo",
+   "ticker": "NVDA"
   }
  ],
  "daily_calendar": {
@@ -475,20 +486,6 @@
    "ticker": "MRNA"
   },
   {
-   "close": 150.49,
-   "close_date": "2026-11-27",
-   "cost": 0,
-   "entry": "2026-11-26",
-   "high_close": 150.49,
-   "high_date": "2026-11-27",
-   "prev_close": 154.72,
-   "shares": 0.6435,
-   "sleeve": "moomoo",
-   "stop": null,
-   "strategy": "gift",
-   "ticker": "NVDA"
-  },
-  {
    "close": 46.73,
    "close_date": "2026-11-30",
    "cost": 46.73,
@@ -675,8 +672,8 @@
   ],
   [
    "NVDA",
-   71.61,
-   96.8403
+   168.18,
+   0
   ],
   [
    "APA",
@@ -686,9 +683,9 @@
  ],
  "sleeves": {
   "ira_cash": 1615.25,
-  "moomoo_cash": 3847.77
+  "moomoo_cash": 3944.34
  },
- "updated_at": "2026-11-30 09:35 ET",
+ "updated_at": "2026-11-30 11:48 ET",
  "version": 2,
  "weekly_champions": [
   {
