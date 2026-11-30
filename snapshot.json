@@ -234,6 +234,28 @@
    "shares": 60,
    "sleeve": "moomoo",
    "ticker": "SNDK"
+  },
+  {
+   "cost": 337.74,
+   "dayMove": 16.24,
+   "exit": 333.45,
+   "exit_date": "2026-11-30",
+   "pnl": -17.16,
+   "reason": "掉名出场",
+   "shares": 4,
+   "sleeve": "IRA",
+   "ticker": "VLO"
+  },
+  {
+   "cost": 338.951,
+   "dayMove": 40.6,
+   "exit": 333.45,
+   "exit_date": "2026-11-30",
+   "pnl": -55.01,
+   "reason": "掉名出场",
+   "shares": 10,
+   "sleeve": "moomoo",
+   "ticker": "VLO"
   }
  ],
  "daily_calendar": {
@@ -411,20 +433,6 @@
    "ticker": "TGT"
   },
   {
-   "close": 329.39,
-   "close_date": "2026-11-27",
-   "cost": 337.74,
-   "entry": "2026-11-23",
-   "high_close": 337.74,
-   "high_date": "2026-11-23",
-   "prev_close": 323.0,
-   "shares": 4,
-   "sleeve": "IRA",
-   "stop": 270.19,
-   "strategy": "champion",
-   "ticker": "VLO"
-  },
-  {
    "close": 228.64,
    "close_date": "2026-11-27",
    "cost": 205.14,
@@ -434,7 +442,7 @@
    "prev_close": 220.84,
    "shares": 9,
    "sleeve": "IRA",
-   "stop": 186.35,
+   "stop": 187.61,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -453,20 +461,6 @@
    "ticker": "TGT"
   },
   {
-   "close": 329.39,
-   "close_date": "2026-11-27",
-   "cost": 338.951,
-   "entry": "2026-11-23",
-   "high_close": 338.951,
-   "high_date": "2026-11-23",
-   "prev_close": 323.0,
-   "shares": 10,
-   "sleeve": "moomoo",
-   "stop": 271.16,
-   "strategy": "champion",
-   "ticker": "VLO"
-  },
-  {
    "close": 228.64,
    "close_date": "2026-11-27",
    "cost": 208.5488,
@@ -476,7 +470,7 @@
    "prev_close": 220.84,
    "shares": 34,
    "sleeve": "moomoo",
-   "stop": 186.35,
+   "stop": 186.93,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -493,6 +487,34 @@
    "stop": null,
    "strategy": "gift",
    "ticker": "NVDA"
+  },
+  {
+   "close": 46.73,
+   "close_date": "2026-11-30",
+   "cost": 46.73,
+   "entry": "2026-11-30",
+   "high_close": 46.73,
+   "high_date": "2026-11-30",
+   "prev_close": 46.1,
+   "shares": 35,
+   "sleeve": "IRA",
+   "stop": 41.12,
+   "strategy": "champion",
+   "ticker": "APA"
+  },
+  {
+   "close": 46.73,
+   "close_date": "2026-11-30",
+   "cost": 46.73,
+   "entry": "2026-11-30",
+   "high_close": 46.73,
+   "high_date": "2026-11-30",
+   "prev_close": 46.1,
+   "shares": 44,
+   "sleeve": "moomoo",
+   "stop": 41.12,
+   "strategy": "champion",
+   "ticker": "APA"
   }
  ],
  "ranking": [
@@ -583,8 +605,8 @@
   ],
   [
    "VLO",
-   -199.4,
-   -129.01
+   -271.57,
+   0
   ],
   [
    "SKHY",
@@ -655,13 +677,18 @@
    "NVDA",
    71.61,
    96.8403
+  ],
+  [
+   "APA",
+   0,
+   0
   ]
  ],
  "sleeves": {
-  "ira_cash": 1917.0,
-  "moomoo_cash": 2569.59
+  "ira_cash": 1615.25,
+  "moomoo_cash": 3847.77
  },
- "updated_at": "2026-11-27 16:22 ET",
+ "updated_at": "2026-11-30 09:35 ET",
  "version": 2,
  "weekly_champions": [
   {
@@ -690,7 +717,7 @@
    "ticker": "APA",
    "change_pct": 89.9,
    "close": 46.1,
-   "status": "未持仓"
+   "status": "持仓中"
   }
  ]
 }
