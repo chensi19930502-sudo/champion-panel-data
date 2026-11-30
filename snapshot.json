@@ -460,7 +460,7 @@
    "prev_close": 228.64,
    "shares": 9,
    "sleeve": "IRA",
-   "stop": 187.61,
+   "stop": 202.77,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -488,7 +488,7 @@
    "prev_close": 228.64,
    "shares": 34,
    "sleeve": "moomoo",
-   "stop": 186.93,
+   "stop": 202.09,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -502,7 +502,7 @@
    "prev_close": 46.1,
    "shares": 35,
    "sleeve": "IRA",
-   "stop": 41.12,
+   "stop": 41.16,
    "strategy": "champion",
    "ticker": "APA"
   },
@@ -516,7 +516,7 @@
    "prev_close": 46.1,
    "shares": 44,
    "sleeve": "moomoo",
-   "stop": 41.12,
+   "stop": 41.16,
    "strategy": "champion",
    "ticker": "APA"
   }
@@ -692,7 +692,7 @@
   "ira_cash": 1615.25,
   "moomoo_cash": 3944.34
  },
- "updated_at": "2026-11-30 16:18 ET",
+ "updated_at": "2026-11-30 16:51 ET",
  "version": 2,
  "weekly_champions": [
   {
