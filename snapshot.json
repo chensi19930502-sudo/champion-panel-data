@@ -460,7 +460,7 @@
    "prev_close": 171.29,
    "shares": 12,
    "sleeve": "IRA",
-   "stop": 156.73,
+   "stop": 156.91,
    "strategy": "champion",
    "ticker": "TGT"
   },
@@ -474,7 +474,7 @@
    "prev_close": 238.53,
    "shares": 9,
    "sleeve": "IRA",
-   "stop": 202.77,
+   "stop": 211.64,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -488,7 +488,7 @@
    "prev_close": 171.29,
    "shares": 12,
    "sleeve": "moomoo",
-   "stop": 156.73,
+   "stop": 156.93,
    "strategy": "champion",
    "ticker": "TGT"
   },
@@ -502,7 +502,7 @@
    "prev_close": 238.53,
    "shares": 34,
    "sleeve": "moomoo",
-   "stop": 202.09,
+   "stop": 210.96,
    "strategy": "champion",
    "ticker": "MRNA"
   },
@@ -516,7 +516,7 @@
    "prev_close": 47.6,
    "shares": 35,
    "sleeve": "IRA",
-   "stop": 41.99,
+   "stop": 42.41,
    "strategy": "champion",
    "ticker": "APA"
   },
@@ -530,7 +530,7 @@
    "prev_close": 47.6,
    "shares": 44,
    "sleeve": "moomoo",
-   "stop": 41.99,
+   "stop": 42.41,
    "strategy": "champion",
    "ticker": "APA"
   }
