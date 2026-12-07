@@ -573,6 +573,20 @@
    "stop": 313.28,
    "strategy": "champion",
    "ticker": "VLO"
+  },
+  {
+   "close": 96.0,
+   "close_date": "2026-12-07",
+   "cost": 96.0,
+   "entry": "2026-12-07",
+   "high_close": 96.0,
+   "high_date": "2026-12-07",
+   "prev_close": 96.0,
+   "shares": 40,
+   "sleeve": "moomoo",
+   "stop": 81.06,
+   "strategy": "champion",
+   "ticker": "SNDK"
   }
  ],
  "ranking": [
@@ -756,7 +770,7 @@
   "ira_cash": 61.86,
   "moomoo_cash": 389.17
  },
- "updated_at": "2026-12-07 09:45 ET",
+ "updated_at": "2026-12-07 14:24 ET",
  "version": 2,
  "weekly_champions": [
   {
