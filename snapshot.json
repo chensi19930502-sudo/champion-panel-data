@@ -542,7 +542,7 @@
    "prev_close": 92.109,
    "shares": 11,
    "sleeve": "IRA",
-   "stop": 82.28,
+   "stop": 81.06,
    "strategy": "champion",
    "ticker": "SNDK"
   },
@@ -559,20 +559,6 @@
    "stop": 313.28,
    "strategy": "champion",
    "ticker": "VLO"
-  },
-  {
-   "close": 93.5,
-   "close_date": "2026-12-07",
-   "cost": 93.5,
-   "entry": "2026-12-07",
-   "high_close": 93.5,
-   "high_date": "2026-12-07",
-   "prev_close": 93.5,
-   "shares": 19,
-   "sleeve": "moomoo",
-   "stop": 82.28,
-   "strategy": "champion",
-   "ticker": "SNDK"
   },
   {
    "close": 356.0,
@@ -768,9 +754,9 @@
  ],
  "sleeves": {
   "ira_cash": 61.86,
-  "moomoo_cash": -1387.29
+  "moomoo_cash": 389.17
  },
- "updated_at": "2026-12-07 09:38 ET",
+ "updated_at": "2026-12-07 09:45 ET",
  "version": 2,
  "weekly_champions": [
   {
