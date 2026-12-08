@@ -29,7 +29,8 @@
   "2026-12-02": 760.48,
   "2026-12-03": -519.47,
   "2026-12-04": 353.5,
-  "2026-12-07": 5.36
+  "2026-12-07": 5.36,
+  "2026-12-08": -307.78
  },
  "closed": [
   {
@@ -327,11 +328,12 @@
   "2026-12-02": 760.48,
   "2026-12-03": -519.47,
   "2026-12-04": 353.5,
-  "2026-12-07": 5.36
+  "2026-12-07": 5.36,
+  "2026-12-08": -307.78
  },
  "expenses": {
-  "total": 23470.83,
-  "count": 155,
+  "total": 23487.78,
+  "count": 156,
   "by_category": [
    [
     "亚马逊",
@@ -365,8 +367,8 @@
    ],
    [
     "吃喝",
-    511.07,
-    58
+    528.02,
+    59
    ],
    [
     "沃尔玛",
@@ -402,8 +404,8 @@
   "by_month": [
    [
     "2026-12",
-    45.19,
-    4
+    62.14,
+    5
    ],
    [
     "2026-11",
@@ -479,69 +481,69 @@
  },
  "positions": [
   {
-   "close": 178.71,
-   "close_date": "2026-12-07",
+   "close": 173.69,
+   "close_date": "2026-12-08",
    "cost": 161.21,
    "entry": "2026-11-09",
    "high_close": 178.71,
    "high_date": "2026-12-07",
-   "prev_close": 176.9,
+   "prev_close": 178.71,
    "shares": 12,
    "sleeve": "IRA",
-   "stop": 157.51,
+   "stop": 159.37,
    "strategy": "champion",
    "ticker": "TGT"
   },
   {
-   "close": 258.39,
-   "close_date": "2026-12-07",
+   "close": 256.68,
+   "close_date": "2026-12-08",
    "cost": 205.14,
    "entry": "2026-11-23",
    "high_close": 258.39,
    "high_date": "2026-12-07",
-   "prev_close": 253.34,
+   "prev_close": 258.39,
    "shares": 9,
    "sleeve": "IRA",
-   "stop": 211.63,
+   "stop": 216.68,
    "strategy": "champion",
    "ticker": "MRNA"
   },
   {
-   "close": 178.71,
-   "close_date": "2026-12-07",
+   "close": 173.69,
+   "close_date": "2026-12-08",
    "cost": 161.053,
    "entry": "2026-11-09",
    "high_close": 178.71,
    "high_date": "2026-12-07",
-   "prev_close": 176.9,
+   "prev_close": 178.71,
    "shares": 12,
    "sleeve": "moomoo",
-   "stop": 157.51,
+   "stop": 159.37,
    "strategy": "champion",
    "ticker": "TGT"
   },
   {
-   "close": 258.39,
-   "close_date": "2026-12-07",
+   "close": 256.68,
+   "close_date": "2026-12-08",
    "cost": 208.5488,
    "entry": "2026-11-23",
    "high_close": 258.39,
    "high_date": "2026-12-07",
-   "prev_close": 253.34,
+   "prev_close": 258.39,
    "shares": 34,
    "sleeve": "moomoo",
-   "stop": 211.63,
+   "stop": 216.68,
    "strategy": "champion",
    "ticker": "MRNA"
   },
   {
-   "close": 90.83,
-   "close_date": "2026-12-07",
+   "close": 89.6,
+   "close_date": "2026-12-08",
    "cost": 92.109,
    "entry": "2026-12-07",
    "high_close": 93.6,
    "high_date": "2026-12-07",
-   "prev_close": 92.109,
+   "prev_close": 90.83,
    "shares": 11,
    "sleeve": "IRA",
    "stop": 81.06,
@@ -549,13 +551,13 @@
    "ticker": "SNDK"
   },
   {
-   "close": 350.81,
-   "close_date": "2026-12-07",
+   "close": 346.17,
+   "close_date": "2026-12-08",
    "cost": 356.557,
    "entry": "2026-12-07",
    "high_close": 357.68,
    "high_date": "2026-12-07",
-   "prev_close": 356.557,
+   "prev_close": 350.81,
    "shares": 6,
    "sleeve": "IRA",
    "stop": 313.28,
@@ -563,13 +565,13 @@
    "ticker": "VLO"
   },
   {
-   "close": 350.81,
-   "close_date": "2026-12-07",
+   "close": 346.17,
+   "close_date": "2026-12-08",
    "cost": 356.0,
    "entry": "2026-12-07",
    "high_close": 356.0,
    "high_date": "2026-12-07",
-   "prev_close": 356.0,
+   "prev_close": 350.81,
    "shares": 5,
    "sleeve": "moomoo",
    "stop": 313.28,
@@ -577,13 +579,13 @@
    "ticker": "VLO"
   },
   {
-   "close": 90.83,
-   "close_date": "2026-12-07",
+   "close": 89.6,
+   "close_date": "2026-12-08",
    "cost": 96.0,
    "entry": "2026-12-07",
    "high_close": 90.83,
    "high_date": "2026-12-07",
-   "prev_close": 96.0,
+   "prev_close": 90.83,
    "shares": 40,
    "sleeve": "moomoo",
    "stop": 81.06,
@@ -600,7 +602,7 @@
   [
    "MRNA",
    320.19,
-   2173.8508
+   2100.3208
   ],
   [
    "QQQM",
@@ -680,7 +682,7 @@
   [
    "VLO",
    -271.57,
-   -60.432
+   -111.472
   ],
   [
    "SKHY",
@@ -705,7 +707,7 @@
   [
    "SNDK",
    -1628.11,
-   -220.869
+   -283.599
   ],
   [
    "HUBB",
@@ -745,7 +747,7 @@
   [
    "TGT",
    0,
-   421.884
+   301.404
   ],
   [
    "NVDA",
@@ -772,7 +774,7 @@
   "ira_cash": 61.86,
   "moomoo_cash": 389.17
  },
- "updated_at": "2026-12-07 16:16 ET",
+ "updated_at": "2026-12-08 16:13 ET",
  "version": 2,
  "weekly_champions": [
   {
