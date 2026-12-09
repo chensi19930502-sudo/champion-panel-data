@@ -543,12 +543,12 @@
       "close_date": "2026-12-09",
       "cost": 92.109,
       "entry": "2026-12-07",
-      "high_close": 93.6,
-      "high_date": "2026-12-07",
+      "high_close": 93.42,
+      "high_date": "2026-12-09",
       "prev_close": 89.6,
       "shares": 11,
       "sleeve": "IRA",
-      "stop": 81.06,
+      "stop": 81.9,
       "strategy": "champion",
       "ticker": "SNDK"
     },
@@ -590,7 +590,7 @@
       "prev_close": 89.6,
       "shares": 40,
       "sleeve": "moomoo",
-      "stop": 81.06,
+      "stop": 81.9,
       "strategy": "champion",
       "ticker": "SNDK"
     }
