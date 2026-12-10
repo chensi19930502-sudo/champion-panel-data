@@ -297,6 +297,17 @@
       "shares": 44,
       "sleeve": "moomoo",
       "ticker": "APA"
+    },
+    {
+      "cost": 91.0,
+      "dayMove": 8.32,
+      "exit": 95.5,
+      "exit_date": "2026-12-10",
+      "pnl": 18.0,
+      "reason": "止盈出场",
+      "shares": 4,
+      "sleeve": "moomoo",
+      "ticker": "SNDK"
     }
   ],
   "daily_calendar": {
@@ -593,20 +604,6 @@
       "stop": 81.9,
       "strategy": "champion",
       "ticker": "SNDK"
-    },
-    {
-      "close": 93.42,
-      "close_date": "2026-12-09",
-      "cost": 91.0,
-      "entry": "2026-12-09",
-      "high_close": 91.0,
-      "high_date": "2026-12-09",
-      "prev_close": 89.6,
-      "shares": 4,
-      "sleeve": "moomoo",
-      "stop": 87.5,
-      "strategy": "champion",
-      "ticker": "SNDK"
     }
   ],
   "ranking": [
@@ -722,7 +719,7 @@
     ],
     [
       "SNDK",
-      -1628.11,
+      -1610.11,
       -283.599
     ],
     [
@@ -788,9 +785,9 @@
   ],
   "sleeves": {
     "ira_cash": 61.86,
-    "moomoo_cash": 25.17
+    "moomoo_cash": 407.17
   },
-  "updated_at": "2026-12-09 20:44 ET",
+  "updated_at": "2026-12-10T09:49:28-05:00",
   "version": 2,
   "weekly_champions": [
     {
