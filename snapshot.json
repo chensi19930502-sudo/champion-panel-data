@@ -583,12 +583,12 @@
     {
       "close": 93.42,
       "close_date": "2026-12-09",
-      "cost": 96.0,
+      "cost": 95.5455,
       "entry": "2026-12-07",
       "high_close": 93.42,
       "high_date": "2026-12-09",
       "prev_close": 89.6,
-      "shares": 40,
+      "shares": 44,
       "sleeve": "moomoo",
       "stop": 81.9,
       "strategy": "champion",
@@ -774,9 +774,9 @@
   ],
   "sleeves": {
     "ira_cash": 61.86,
-    "moomoo_cash": 389.17
+    "moomoo_cash": 25.17
   },
-  "updated_at": "2026-12-09 16:17 ET",
+  "updated_at": "2026-12-09 20:41 ET",
   "version": 2,
   "weekly_champions": [
     {
