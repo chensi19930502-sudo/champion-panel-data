@@ -540,12 +540,12 @@
   {
    "close": 238.7,
    "close_date": "2026-12-10",
-   "cost": 208.5488,
+   "cost": 209.476,
    "entry": "2026-11-23",
    "high_close": 258.39,
    "high_date": "2026-12-07",
    "prev_close": 250.36,
-   "shares": 34,
+   "shares": 35,
    "sleeve": "moomoo",
    "stop": 216.68,
    "strategy": "champion",
@@ -606,20 +606,6 @@
    "stop": 81.9,
    "strategy": "champion",
    "ticker": "SNDK"
-  },
-  {
-   "close": 238.7,
-   "close_date": "2026-12-10",
-   "cost": 241.0,
-   "entry": "2026-12-10",
-   "high_close": 241.0,
-   "high_date": "2026-12-10",
-   "prev_close": 250.36,
-   "shares": 1,
-   "sleeve": "moomoo",
-   "stop": 218.0,
-   "strategy": "champion",
-   "ticker": "MRNA"
   }
  ],
  "ranking": [
@@ -803,7 +789,7 @@
   "ira_cash": 61.86,
   "moomoo_cash": 166.17
  },
- "updated_at": "2026-12-10T16:13:35-05:00",
+ "updated_at": "2026-12-11T13:13:00-05:00",
  "version": 2,
  "weekly_champions": [
   {
