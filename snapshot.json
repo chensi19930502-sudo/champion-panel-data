@@ -492,9 +492,9 @@
   "total": 26287.78
  },
  "gate": {
-  "date": "2026-12-04",
   "state": "开启",
-  "vix": 21.85
+  "vix": 23.38,
+  "date": "2026-12-11"
  },
  "positions": [
   {
@@ -791,36 +791,36 @@
   "ira_cash": 61.86,
   "moomoo_cash": 166.17
  },
- "updated_at": "2026-12-11T16:13:46-05:00",
+ "updated_at": "2026-12-11T16:24:22-05:00",
  "version": 2,
  "weekly_champions": [
   {
-   "change_pct": 814.58,
-   "close": 253.34,
    "rank": 1,
-   "status": "持仓中",
-   "ticker": "MRNA"
+   "ticker": "MRNA",
+   "change_pct": 698.07,
+   "close": 235.11,
+   "status": "持仓中"
   },
   {
-   "change_pct": 258.77,
-   "close": 102.46,
    "rank": 2,
-   "status": "持仓中",
-   "ticker": "SNDK"
+   "ticker": "SNDK",
+   "change_pct": 232.1,
+   "close": 85.59,
+   "status": "持仓中"
   },
   {
-   "change_pct": 108.44,
-   "close": 356.38,
    "rank": 3,
-   "status": "持仓中",
-   "ticker": "VLO"
+   "ticker": "SN",
+   "change_pct": 114.1,
+   "close": 241.23,
+   "status": "未持仓"
   },
   {
-   "change_pct": 98.56,
-   "close": 176.9,
    "rank": 4,
-   "status": "持仓中",
-   "ticker": "TGT"
+   "ticker": "VLO",
+   "change_pct": 101.2,
+   "close": 332.46,
+   "status": "持仓中"
   }
  ]
 }
