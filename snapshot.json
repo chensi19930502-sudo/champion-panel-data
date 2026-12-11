@@ -32,7 +32,8 @@
   "2026-12-07": 5.36,
   "2026-12-08": -307.78,
   "2026-12-09": -104.3,
-  "2026-12-10": -1095.62
+  "2026-12-10": -1095.62,
+  "2026-12-11": -307.53
  },
  "closed": [
   {
@@ -344,16 +345,20 @@
   "2026-12-07": 5.36,
   "2026-12-08": -307.78,
   "2026-12-09": -104.3,
-  "2026-12-10": -1095.62
+  "2026-12-10": -1095.62,
+  "2026-12-11": -307.53
  },
  "expenses": {
-  "total": 23487.78,
-  "count": 156,
   "by_category": [
    [
     "亚马逊",
     6837.52,
     11
+   ],
+   [
+    "证券",
+    5090.0,
+    4
    ],
    [
     "lease月供",
@@ -369,11 +374,6 @@
     "保险",
     3040.34,
     13
-   ],
-   [
-    "证券",
-    2290.0,
-    2
    ],
    [
     "汇款",
@@ -419,8 +419,8 @@
   "by_month": [
    [
     "2026-12",
-    62.14,
-    5
+    2862.14,
+    7
    ],
    [
     "2026-11",
@@ -487,22 +487,24 @@
     237.99,
     1
    ]
-  ]
+  ],
+  "count": 158,
+  "total": 26287.78
  },
  "gate": {
+  "date": "2026-12-04",
   "state": "开启",
-  "vix": 21.85,
-  "date": "2026-12-04"
+  "vix": 21.85
  },
  "positions": [
   {
-   "close": 164.99,
-   "close_date": "2026-12-10",
+   "close": 164.28,
+   "close_date": "2026-12-11",
    "cost": 161.21,
    "entry": "2026-11-09",
    "high_close": 178.71,
    "high_date": "2026-12-07",
-   "prev_close": 171.89,
+   "prev_close": 164.99,
    "shares": 12,
    "sleeve": "IRA",
    "stop": 159.37,
@@ -510,13 +512,13 @@
    "ticker": "TGT"
   },
   {
-   "close": 238.7,
-   "close_date": "2026-12-10",
+   "close": 235.11,
+   "close_date": "2026-12-11",
    "cost": 205.14,
    "entry": "2026-11-23",
    "high_close": 258.39,
    "high_date": "2026-12-07",
-   "prev_close": 250.36,
+   "prev_close": 238.7,
    "shares": 9,
    "sleeve": "IRA",
    "stop": 216.68,
@@ -524,13 +526,13 @@
    "ticker": "MRNA"
   },
   {
-   "close": 164.99,
-   "close_date": "2026-12-10",
+   "close": 164.28,
+   "close_date": "2026-12-11",
    "cost": 161.053,
    "entry": "2026-11-09",
    "high_close": 178.71,
    "high_date": "2026-12-07",
-   "prev_close": 171.89,
+   "prev_close": 164.99,
    "shares": 12,
    "sleeve": "moomoo",
    "stop": 159.37,
@@ -538,13 +540,13 @@
    "ticker": "TGT"
   },
   {
-   "close": 238.7,
-   "close_date": "2026-12-10",
+   "close": 235.11,
+   "close_date": "2026-12-11",
    "cost": 209.476,
    "entry": "2026-11-23",
    "high_close": 258.39,
    "high_date": "2026-12-07",
-   "prev_close": 250.36,
+   "prev_close": 238.7,
    "shares": 35,
    "sleeve": "moomoo",
    "stop": 216.68,
@@ -552,13 +554,13 @@
    "ticker": "MRNA"
   },
   {
-   "close": 85.43,
-   "close_date": "2026-12-10",
+   "close": 85.59,
+   "close_date": "2026-12-11",
    "cost": 92.109,
    "entry": "2026-12-07",
    "high_close": 93.42,
    "high_date": "2026-12-09",
-   "prev_close": 93.42,
+   "prev_close": 85.43,
    "shares": 11,
    "sleeve": "IRA",
    "stop": 81.9,
@@ -566,13 +568,13 @@
    "ticker": "SNDK"
   },
   {
-   "close": 345.14,
-   "close_date": "2026-12-10",
+   "close": 332.35,
+   "close_date": "2026-12-11",
    "cost": 356.557,
    "entry": "2026-12-07",
    "high_close": 357.68,
    "high_date": "2026-12-07",
-   "prev_close": 347.61,
+   "prev_close": 345.14,
    "shares": 6,
    "sleeve": "IRA",
    "stop": 313.28,
@@ -580,13 +582,13 @@
    "ticker": "VLO"
   },
   {
-   "close": 345.14,
-   "close_date": "2026-12-10",
+   "close": 332.35,
+   "close_date": "2026-12-11",
    "cost": 356.0,
    "entry": "2026-12-07",
    "high_close": 356.0,
    "high_date": "2026-12-07",
-   "prev_close": 347.61,
+   "prev_close": 345.14,
    "shares": 5,
    "sleeve": "moomoo",
    "stop": 313.28,
@@ -594,13 +596,13 @@
    "ticker": "VLO"
   },
   {
-   "close": 85.43,
-   "close_date": "2026-12-10",
+   "close": 85.59,
+   "close_date": "2026-12-11",
    "cost": 96.0,
    "entry": "2026-12-07",
    "high_close": 93.42,
    "high_date": "2026-12-09",
-   "prev_close": 93.42,
+   "prev_close": 85.43,
    "shares": 40,
    "sleeve": "moomoo",
    "stop": 81.9,
@@ -789,36 +791,36 @@
   "ira_cash": 61.86,
   "moomoo_cash": 166.17
  },
- "updated_at": "2026-12-11T13:13:00-05:00",
+ "updated_at": "2026-12-11T16:13:46-05:00",
  "version": 2,
  "weekly_champions": [
   {
-   "rank": 1,
-   "ticker": "MRNA",
    "change_pct": 814.58,
    "close": 253.34,
-   "status": "持仓中"
+   "rank": 1,
+   "status": "持仓中",
+   "ticker": "MRNA"
   },
   {
-   "rank": 2,
-   "ticker": "SNDK",
    "change_pct": 258.77,
    "close": 102.46,
-   "status": "持仓中"
+   "rank": 2,
+   "status": "持仓中",
+   "ticker": "SNDK"
   },
   {
-   "rank": 3,
-   "ticker": "VLO",
    "change_pct": 108.44,
    "close": 356.38,
-   "status": "持仓中"
+   "rank": 3,
+   "status": "持仓中",
+   "ticker": "VLO"
   },
   {
-   "rank": 4,
-   "ticker": "TGT",
    "change_pct": 98.56,
    "close": 176.9,
-   "status": "持仓中"
+   "rank": 4,
+   "status": "持仓中",
+   "ticker": "TGT"
   }
  ]
 }
